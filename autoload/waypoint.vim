@@ -11,7 +11,7 @@ function waypoint#open(name) abort
 endfunction
 
 function waypoint#add(name, ...) abort
-	let l:path = a:0 > 0 ? a:1 : expand('%') 
+	let l:path = a:0 > 0 ? a:1 : expand('%:p') 
 	call system('waypoint add ' . shellescape(a:name) . ' ' . shellescape(l:path))
 	echo 'Waypoint ' . a:name . ' added'
 endfunction
