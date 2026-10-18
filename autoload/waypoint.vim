@@ -10,8 +10,9 @@ function waypoint#open(name) abort
 	execute 'edit ' . fnameescape(l:path)
 endfunction
 
-function waypoint#add(name, path) abort
-	call system('waypoint add ' . shellescape(a:name) . ' ' . shellescape(a:path))
+function waypoint#add(name, ...) abort
+	let l:path = a:0 > 0 ? a:1 : expand('%') 
+	call system('waypoint add ' . shellescape(a:name) . ' ' . shellescape(l:path))
 	echo 'Waypoint ' . a:name . ' added'
 endfunction
 
