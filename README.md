@@ -32,6 +32,7 @@ To automaticly install waypoint.vim you use [vim-plug](https://github.com/junegu
     ```
     :WaypointAdd [name] [filepath]
     ```
+    **Note** [filepath] is not nessesery, but whitout the path the path added will be a complete path and not relative, so can disrupt the workflow on local waypoints.
 
 - **WaypointTag** - tags a bookmark
     ```
