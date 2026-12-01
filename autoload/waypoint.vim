@@ -22,7 +22,7 @@ function waypoint#tag(name, tag) abort
 endfunction
 
 function waypoint#list(filter, ...) abort
-	let l:serch = a:0 > 0 ? a:1 : ''
+	let l:serch = a:0 > 0 ? a:1 : 'false'
 	let l:out = system('waypoint list ' . shellescape(a:filter) . ' ' . shellescape(l:serch) . ' false')
 	echo l:out
 endfunction
